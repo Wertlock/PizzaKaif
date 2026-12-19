@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — ПиццаКайф</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="ПиццаКайф" class="logo__img">
+                <span class="logo__text">ПиццаКайф</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="menu.html" class="nav__link active">Меню</a></li>
+                    <li><a href="about.html" class="nav__link">О нас</a></li>
+                    <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="cart.html" class="cart-btn">
+                    🛒 Корзина <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-header__title">Каталог пицц</h1>
+            <p class="page-header__subtitle">Выберите пиццу по душе</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container menu-layout">
+
+            <!-- Фильтры -->
+            <aside class="filters">
+                <h2 class="filters__title">Фильтры</h2>
+
+                <div class="filter-group">
+                    <h3 class="filter-group__title">Категория</h3>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" value="Классическая" class="filter-category"> Классическая
+                    </label>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" value="Острая" class="filter-category"> Острая
+                    </label>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" value="Вегетарианская" class="filter-category"> Вегетарианская
+                    </label>
+                    <label class="filter-checkbox">
+                        <input type="checkbox" value="Мясная" class="filter-category"> Мясная
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-group__title">Цена, ₽</h3>
+                    <div class="filter-range">
+                        <input type="number" id="minPrice" placeholder="от" min="0" value="0">
+                        <input type="number" id="maxPrice" placeholder="до" min="0" value="2000">
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-group__title">Сортировка</h3>
+                    <select id="sortSelect" class="filter-select">
+                        <option value="default">По популярности</option>
+                        <option value="price-asc">Цена: по возрастанию</option>
+                        <option value="price-desc">Цена: по убыванию</option>
+                        <option value="name">По названию</option>
+                    </select>
+                </div>
+
+                <button class="btn btn--primary btn--full" id="applyFilters">Применить фильтры</button>
+                <button class="btn btn--outline btn--full" id="resetFilters">Сбросить</button>
+            </aside>
+
+            <!-- Каталог -->
+            <div class="catalog">
+                <div class="pizza-grid" id="pizzaGrid">
+                    <!-- Карточки заполняются через JS -->
+                </div>
+                <p class="empty-message" id="emptyMessage" style="display:none;">Ничего не найдено. Попробуйте изменить фильтры.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <h3 class="footer__title">ПиццаКайф</h3>
+                <p class="footer__text">Доставка пиццы в Астрахани. Работаем ежедневно с 10:00 до 23:00.</p>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">Навигация</h3>
+                <ul class="footer__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">Контакты</h3>
+                <p class="footer__text">📞 +7 (999) 123-45-67</p>
+                <p class="footer__text">📧 info@pizzakayf.ru</p>
+                <p class="footer__text">📍 г. Астрахань, ул. Ленина, 15</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2025 ПиццаКайф. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
